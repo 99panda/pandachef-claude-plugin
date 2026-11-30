@@ -1,0 +1,20 @@
+{
+  "name": "99pandas",
+  "owner": {
+    "name": "99 Pandas UG (haftungsbeschränkt)",
+    "url": "https://www.99pandas.de"
+  },
+  "description": "PandaChef by 99pandas: your recipes, pantry, shopping list and meal plan in Claude.",
+  "metadata": {
+    "description": "PandaChef by 99pandas: your recipes, pantry, shopping list and meal plan in Claude."
+  },
+  "plugins": [
+    {
+      "name": "pandachef",
+      "source": "./pandachef",
+      "description": "Find, create and organise recipes, your pantry, shopping list and meal plan in PandaChef.",
+      "category": "productivity",
+      "homepage": "https://www.99pandas.de/guides/connect-ai-assistant"
+    }
+  ]
+}
